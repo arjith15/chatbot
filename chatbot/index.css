@@ -1,0 +1,124 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: violet;
+
+}
+#parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#container{
+    width:400px;
+    border-radius: 10px;
+    box-shadow: #64646f33 0px 7px 29px 0px;
+    background-color: greenyellow;
+
+
+}
+#one{
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+}
+
+#chat{
+    height: 450px;
+    overflow-y: scroll;
+    margin: 20px;
+    border:solid 2px grey;
+    border-radius: 5%;
+    background: azure;
+}
+
+.input{
+    position:relative;
+    padding: 12px;
+    width:350px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    font-size: 15px;
+    bottom:5px;
+    left: 10px;
+
+}
+
+#button{
+    
+    border-radius: 30px;
+    float: right;
+    padding: 10px;
+    margin-bottom:5px;
+    margin-right: 3px;
+    cursor: pointer;
+   }
+
+   #chat::-webkit-scrollbar{
+    width: 10px;
+   }
+
+
+   #chat::-webkit-scrollbar-thumb{
+    border-radius: 20px;
+    background-color: wheat;
+    }
+.message{
+   
+    display: flex;
+    align-items: center;
+    margin:10px 0;
+}
+
+.user{
+    justify-content: flex-end;
+}
+
+.bot{
+    justify-content: flex-start;
+}
+
+.avatar{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin: 0 10px;
+}
+
+
+
+.user .avatar{
+    order:2;
+    background: url(useravatar.png);
+    background-size: cover;
+}
+
+.bot .avatar{
+    order:1;
+    background: url(botavatar.png);
+    background-size: cover;
+}
+
+.text{
+    max-width: 70%;
+    padding:10px;
+    border-radius: 10px;
+    font-size: 16px;
+    color:white
+}
+ .user .text{
+    background: green;
+ }
+ .bot .text{
+    background: rgb(55, 0, 255);
+ }
+
+ .input:focus{
+    border-color: aqua;
+    color: black;
+ }
